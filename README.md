@@ -1,4 +1,4 @@
-# llzto-processing-window-public
+# llzto-processing-window
 
 Code and data for the paper "A CALPHAD description of Ta-doped Li<sub>7</sub>La<sub>3</sub>Zr<sub>2</sub>O<sub>12</sub> predicts that water in the furnace atmosphere sets its lithium loss during sintering" by Michael E. Bustamante and Gabriel Bustamante (Odinzen LLC). The paper calculates the equilibrium lithium content of the gas over Li<sub>6.5</sub>La<sub>3</sub>Zr<sub>1.5</sub>Ta<sub>0.5</sub>O<sub>12</sub> at 900–1300 °C in moist air, dry air and nitrogen, then converts it into a lithium budget for sintering. This repository holds the calculated results, the measured literature data and the scripts that turn them into every figure and table value in the paper.
 
