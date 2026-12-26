@@ -1,0 +1,50 @@
+run,T_C,LiOH_data,Li_in_gas_bar_balance,Li_in_gas_bar_full,ratio
+edge_sq,1000,NASA,1.950618e-06,1.950500e-06,1.000060e+00
+edge_sq,1000,solid-gas measurements,4.369548e-06,4.369511e-06,1.000008e+00
+edge_sq,1100,NASA,5.594217e-06,5.593401e-06,1.000146e+00
+edge_sq,1100,solid-gas measurements,8.273325e-06,8.272950e-06,1.000045e+00
+edge_sq,1200,NASA,1.029394e-05,1.029718e-05,9.996856e-01
+edge_sq,1200,solid-gas measurements,1.116984e-05,1.117745e-05,9.993187e-01
+edge_sq,1250,NASA,1.408172e-05,1.410637e-05,9.982529e-01
+edge_sq,1250,solid-gas measurements,1.444623e-05,1.447963e-05,9.976931e-01
+edge_sq,1300,NASA,2.264556e-05,2.274195e-05,9.957616e-01
+edge_sq,1300,solid-gas measurements,2.277728e-05,2.289344e-05,9.949260e-01
+sens_exchange_minus,1250,NASA,1.405197e-05,1.407685e-05,9.982323e-01
+sens_exchange_minus,1250,solid-gas measurements,1.441862e-05,1.445247e-05,9.976574e-01
+sens_exchange_plus,1250,NASA,1.412634e-05,1.415064e-05,9.982829e-01
+sens_exchange_plus,1250,solid-gas measurements,1.448768e-05,1.452042e-05,9.977455e-01
+sens_garnet_minus,1250,NASA,1.093508e-05,1.093853e-05,9.996855e-01
+sens_garnet_minus,1250,solid-gas measurements,1.176738e-05,1.177745e-05,9.991454e-01
+sens_garnet_minus,1300,NASA,1.567526e-05,1.570854e-05,9.978813e-01
+sens_garnet_minus,1300,solid-gas measurements,1.603231e-05,1.607727e-05,9.972033e-01
+sens_garnet_plus15,900,NASA,6.788883e-07,6.797711e-07,9.987013e-01
+sens_garnet_plus15,900,solid-gas measurements,2.010687e-06,2.018768e-06,9.959973e-01
+sens_garnet_plus15,1100,NASA,7.083655e-06,7.082294e-06,1.000192e+00
+sens_garnet_plus15,1100,solid-gas measurements,9.263600e-06,9.262777e-06,1.000089e+00
+sens_garnet_plus15,1250,NASA,1.789519e-05,1.792771e-05,9.981863e-01
+sens_garnet_plus15,1250,solid-gas measurements,1.808920e-05,1.812460e-05,9.980468e-01
+sens_garnet_plus15,1300,NASA,3.231494e-05,3.242445e-05,9.966226e-01
+sens_garnet_plus15,1300,solid-gas measurements,3.239112e-05,3.250344e-05,9.965444e-01
+sens_garnet_plus30,900,NASA,7.274458e-07,7.274236e-07,1.000031e+00
+sens_garnet_plus30,900,solid-gas measurements,2.148742e-06,2.148656e-06,1.000040e+00
+sens_garnet_plus30,1100,NASA,7.083655e-06,7.082294e-06,1.000192e+00
+sens_garnet_plus30,1100,solid-gas measurements,9.263600e-06,9.262777e-06,1.000089e+00
+sens_garnet_plus30,1250,NASA,1.789519e-05,1.792771e-05,9.981863e-01
+sens_garnet_plus30,1250,solid-gas measurements,1.808920e-05,1.812460e-05,9.980468e-01
+sens_garnet_plus30,1300,NASA,3.231494e-05,3.242445e-05,9.966226e-01
+sens_garnet_plus30,1300,solid-gas measurements,3.239112e-05,3.250344e-05,9.965444e-01
+sens_garnet_plus,900,NASA,7.274458e-07,7.274236e-07,1.000031e+00
+sens_garnet_plus,900,solid-gas measurements,2.148742e-06,2.148656e-06,1.000040e+00
+sens_garnet_plus,1100,NASA,7.083655e-06,7.082294e-06,1.000192e+00
+sens_garnet_plus,1100,solid-gas measurements,9.263600e-06,9.262777e-06,1.000089e+00
+sens_garnet_plus,1250,NASA,1.789519e-05,1.792771e-05,9.981863e-01
+sens_garnet_plus,1250,solid-gas measurements,1.808920e-05,1.812460e-05,9.980468e-01
+sens_garnet_plus,1300,NASA,3.231494e-05,3.242445e-05,9.966226e-01
+sens_garnet_plus,1300,solid-gas measurements,3.239112e-05,3.250344e-05,9.965444e-01
+sens_garnet_upmax,900,solid-gas measurements,1.456848e-06,1.456823e-06,1.000017e+00
+sens_garnet_upmax,1100,NASA,5.600845e-06,5.600070e-06,1.000138e+00
+sens_garnet_upmax,1100,solid-gas measurements,8.278489e-06,8.278163e-06,1.000039e+00
+sens_garnet_upmax,1250,NASA,1.490542e-05,1.493598e-05,9.979541e-01
+sens_garnet_upmax,1250,solid-gas measurements,1.521158e-05,1.525184e-05,9.973605e-01
+sens_garnet_upmax,1300,NASA,2.462951e-05,2.474387e-05,9.953780e-01
+sens_garnet_upmax,1300,solid-gas measurements,2.473487e-05,2.487182e-05,9.944939e-01

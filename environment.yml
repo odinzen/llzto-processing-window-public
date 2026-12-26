@@ -1,0 +1,9 @@
+# Versions used for the paper: Python 3.12, numpy 2.5, pandas 3.0, matplotlib 3.11.
+name: llzto-processing-window-public
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - matplotlib

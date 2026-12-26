@@ -1,0 +1,158 @@
+{
+ "MP-0": {
+  "random_0": {
+   "energy_eV_per_fu": -56.316926105242274,
+   "dH_ox_kJ": -87.11081565397092,
+   "above_ordered_kJ": 105.23313505730002,
+   "volume_A3_per_fu": 83.5469112468036,
+   "converged": true,
+   "steps": 1236
+  },
+  "annealed_0": {
+   "energy_eV_per_fu": -57.31043107592948,
+   "dH_ox_kJ": -182.9694408022171,
+   "above_ordered_kJ": 9.374509909053844,
+   "volume_A3_per_fu": 76.80532194476628,
+   "converged": true,
+   "steps": 246
+  },
+  "random_1": {
+   "energy_eV_per_fu": -56.46510942079509,
+   "dH_ox_kJ": -101.40832731007882,
+   "above_ordered_kJ": 90.93562340119213,
+   "volume_A3_per_fu": 81.2220081010379,
+   "converged": true,
+   "steps": 1072
+  },
+  "annealed_1": {
+   "energy_eV_per_fu": -57.215518959970304,
+   "dH_ox_kJ": -173.81181682026127,
+   "above_ordered_kJ": 18.53213389100968,
+   "volume_A3_per_fu": 76.07430204996864,
+   "converged": true,
+   "steps": 611
+  },
+  "random_2": {
+   "energy_eV_per_fu": -56.129774982296134,
+   "dH_ox_kJ": -69.05348341117568,
+   "above_ordered_kJ": 123.29046730009526,
+   "volume_A3_per_fu": 84.27959661472111,
+   "converged": true,
+   "steps": 1367
+  },
+  "annealed_2": {
+   "energy_eV_per_fu": -57.25831456726924,
+   "dH_ox_kJ": -177.94096382918116,
+   "above_ordered_kJ": 14.402986882089781,
+   "volume_A3_per_fu": 77.01092655575586,
+   "converged": true,
+   "steps": 435
+  }
+ },
+ "MP-0b3": {
+  "random_0": {
+   "energy_eV_per_fu": -56.18493653496185,
+   "dH_ox_kJ": -78.64774894251414,
+   "above_ordered_kJ": 108.87105208927898,
+   "volume_A3_per_fu": 82.8818238647617,
+   "converged": true,
+   "steps": 1711
+  },
+  "annealed_0": {
+   "energy_eV_per_fu": -57.196447088836734,
+   "dH_ox_kJ": -176.24364818629857,
+   "above_ordered_kJ": 11.275152845494542,
+   "volume_A3_per_fu": 76.89888716100832,
+   "converged": true,
+   "steps": 257
+  },
+  "random_1": {
+   "energy_eV_per_fu": -56.0745227697393,
+   "dH_ox_kJ": -67.99444368088723,
+   "above_ordered_kJ": 119.5243573509059,
+   "volume_A3_per_fu": 82.97741893159565,
+   "converged": true,
+   "steps": 1188
+  },
+  "annealed_1": {
+   "energy_eV_per_fu": -57.116666085843406,
+   "dH_ox_kJ": -168.54595417818635,
+   "above_ordered_kJ": 18.972846853606768,
+   "volume_A3_per_fu": 76.43270835334647,
+   "converged": true,
+   "steps": 795
+  },
+  "random_2": {
+   "energy_eV_per_fu": -55.87953576827462,
+   "dH_ox_kJ": -49.18106434846695,
+   "above_ordered_kJ": 138.33773668332617,
+   "volume_A3_per_fu": 81.86415637029998,
+   "converged": true,
+   "steps": 1406
+  },
+  "annealed_2": {
+   "energy_eV_per_fu": -57.13930597029302,
+   "dH_ox_kJ": -170.730370221273,
+   "above_ordered_kJ": 16.788430810520097,
+   "volume_A3_per_fu": 77.07385937941432,
+   "converged": true,
+   "steps": 461
+  }
+ },
+ "MPA-0": {
+  "random_0": {
+   "energy_eV_per_fu": -56.19966462946053,
+   "dH_ox_kJ": -68.66495336884475,
+   "above_ordered_kJ": 119.44098409204183,
+   "volume_A3_per_fu": 83.31312174151296,
+   "converged": true,
+   "steps": 1549
+  },
+  "annealed_0": {
+   "energy_eV_per_fu": -57.31689148493915,
+   "dH_ox_kJ": -176.46092168775604,
+   "above_ordered_kJ": 11.645015773130535,
+   "volume_A3_per_fu": 77.21560964480905,
+   "converged": true,
+   "steps": 204
+  },
+  "random_1": {
+   "energy_eV_per_fu": -56.41197546269648,
+   "dH_ox_kJ": -89.1498278068657,
+   "above_ordered_kJ": 98.95610965402088,
+   "volume_A3_per_fu": 81.34106692398662,
+   "converged": true,
+   "steps": 685
+  },
+  "annealed_1": {
+   "energy_eV_per_fu": -57.198164647821976,
+   "dH_ox_kJ": -165.0055271904545,
+   "above_ordered_kJ": 23.100410270432064,
+   "volume_A3_per_fu": 76.7306376720209,
+   "converged": true,
+   "steps": 652
+  },
+  "random_2": {
+   "energy_eV_per_fu": -55.801389459307046,
+   "dH_ox_kJ": -30.23725409403496,
+   "above_ordered_kJ": 157.8686833668516,
+   "volume_A3_per_fu": 81.46199051367118,
+   "converged": true,
+   "steps": 1014
+  },
+  "annealed_2": {
+   "energy_eV_per_fu": -57.25321853168018,
+   "dH_ox_kJ": -170.31741769067878,
+   "above_ordered_kJ": 17.7885197702078,
+   "volume_A3_per_fu": 77.41823650145753,
+   "converged": true,
+   "steps": 387
+  }
+ },
+ "calorimetry_disordered_x0.5": {
+  "linear_kJ": -172.76,
+  "u_kJ": 10.943070866991587,
+  "quadratic_kJ": -173.8800000000001,
+  "source": "Subramani and Navrotsky 2020, 10.1039/c9ra09759g, Table 3"
+ }
+}

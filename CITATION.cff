@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Code and data for: A CALPHAD description of Ta-doped Li7La3Zr2O12 predicts that water in the furnace atmosphere sets its lithium loss during sintering"
+type: software
+authors:
+  - family-names: "Bustamante"
+    given-names: "Michael E."
+    orcid: "https://orcid.org/0009-0009-9001-8151"
+    affiliation: "Odinzen LLC"
+  - family-names: "Bustamante"
+    given-names: "Gabriel"
+    orcid: "https://orcid.org/0009-0005-3269-024X"
+    affiliation: "Odinzen LLC"
+license: MIT
+repository-code: "https://github.com/odinzen/llzto-processing-window-public"
+version: "1.0.0"
+date-released: "2026-12-25"

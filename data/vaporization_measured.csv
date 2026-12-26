@@ -1,0 +1,138 @@
+source,doi,locator,reaction,run,T_K,quantity,value,unit,isotope,p_H2O_mmHg,note
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 2 p.383 (PDF p.4),Li2O(s)=Li2O(g),,1352,-RlnK,31.23,cal/(mol K) K in atm,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 2 p.383 (PDF p.4),Li2O(s)=Li2O(g),,1396,-RlnK,28.98,cal/(mol K) K in atm,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 2 p.383 (PDF p.4),Li2O(s)=Li2O(g),,1414,-RlnK,28.23,cal/(mol K) K in atm,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 2 p.383 (PDF p.4),Li2O(s)=Li2O(g),,1443,-RlnK,26.84,cal/(mol K) K in atm,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 2 p.383 (PDF p.4),Li2O(s)=Li2O(g),,1468,-RlnK,25.74,cal/(mol K) K in atm,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 2 p.383 (PDF p.4),Li2O(s)=Li2O(g),,1482,-RlnK,25.36,cal/(mol K) K in atm,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 2 p.383 (PDF p.4),Li2O(s)=Li2O(g),,1503,-RlnK,24.24,cal/(mol K) K in atm,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 2 p.383 (PDF p.4),Li2O(s)=Li2O(g),,1528,-RlnK,23.29,cal/(mol K) K in atm,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 2 p.383 (PDF p.4),Li2O(s)=Li2O(g),,1550,-RlnK,22.43,cal/(mol K) K in atm,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 2 p.383 (PDF p.4),Li2O(s)=Li2O(g),,1573,-RlnK,21.48,cal/(mol K) K in atm,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 2 p.383 (PDF p.4),Li2O(s)=Li2O(g),,1588,-RlnK,20.90,cal/(mol K) K in atm,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 2 p.383 (PDF p.4),Li2O(s)=Li2O(g),,1599,-RlnK,20.25,cal/(mol K) K in atm,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 2 p.383 (PDF p.4),Li2O(s)=Li2O(g),,1611,-RlnK,20.03,cal/(mol K) K in atm,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 2 p.383 (PDF p.4),Li2O(s)=Li2O(g),,1629,-RlnK,19.14,cal/(mol K) K in atm,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 2 p.383 (PDF p.4),Li2O(s)=Li2O(g),,1650,-RlnK,19.01,cal/(mol K) K in atm,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 2 p.383 (PDF p.4),Li2O(s)=Li2O(g),,1663,-RlnK,18.09,cal/(mol K) K in atm,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 3 left p.383 (PDF p.4),Li2O(s)=Li(g)+LiO(g),,1352,-RlnK,65.43,cal/(mol K) K in atm^2,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 3 left p.383 (PDF p.4),Li2O(s)=Li(g)+LiO(g),,1396,-RlnK,63.44,cal/(mol K) K in atm^2,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 3 left p.383 (PDF p.4),Li2O(s)=Li(g)+LiO(g),,1414,-RlnK,63.15,cal/(mol K) K in atm^2,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 3 left p.383 (PDF p.4),Li2O(s)=Li(g)+LiO(g),,1443,-RlnK,62.18,cal/(mol K) K in atm^2,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 3 left p.383 (PDF p.4),Li2O(s)=Li(g)+LiO(g),,1468,-RlnK,58.07,cal/(mol K) K in atm^2,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 3 left p.383 (PDF p.4),Li2O(s)=Li(g)+LiO(g),,1482,-RlnK,56.69,cal/(mol K) K in atm^2,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 3 left p.383 (PDF p.4),Li2O(s)=Li(g)+LiO(g),,1503,-RlnK,55.36,cal/(mol K) K in atm^2,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 3 left p.383 (PDF p.4),Li2O(s)=Li(g)+LiO(g),,1528,-RlnK,53.73,cal/(mol K) K in atm^2,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 3 left p.383 (PDF p.4),Li2O(s)=Li(g)+LiO(g),,1550,-RlnK,52.04,cal/(mol K) K in atm^2,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 3 left p.383 (PDF p.4),Li2O(s)=Li(g)+LiO(g),,1573,-RlnK,49.71,cal/(mol K) K in atm^2,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 3 left p.383 (PDF p.4),Li2O(s)=Li(g)+LiO(g),,1588,-RlnK,48.61,cal/(mol K) K in atm^2,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 3 left p.383 (PDF p.4),Li2O(s)=Li(g)+LiO(g),,1599,-RlnK,47.57,cal/(mol K) K in atm^2,,,checked at 300 dpi; OCR reads 47.51
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 3 left p.383 (PDF p.4),Li2O(s)=Li(g)+LiO(g),,1611,-RlnK,47.29,cal/(mol K) K in atm^2,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 3 left p.383 (PDF p.4),Li2O(s)=Li(g)+LiO(g),,1629,-RlnK,45.25,cal/(mol K) K in atm^2,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 3 left p.383 (PDF p.4),Li2O(s)=Li(g)+LiO(g),,1650,-RlnK,44.70,cal/(mol K) K in atm^2,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 3 left p.383 (PDF p.4),Li2O(s)=Li(g)+LiO(g),,1663,-RlnK,43.02,cal/(mol K) K in atm^2,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 4 right p.384 (PDF p.5),LiO(g)+Li2O(g)=Li(g)+Li2O2(g),,1528,RlnK,-6.31,cal/(mol K) K dimensionless,,,"T of first row is blurred in print; 1528 K recovered from the row's own third-law dH (45.58 kcal, Li3O column)"
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 4 right p.384 (PDF p.5),LiO(g)+Li2O(g)=Li(g)+Li2O2(g),,1550,RlnK,-6.49,cal/(mol K) K dimensionless,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 4 right p.384 (PDF p.5),LiO(g)+Li2O(g)=Li(g)+Li2O2(g),,1573,RlnK,-6.20,cal/(mol K) K dimensionless,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 4 right p.384 (PDF p.5),LiO(g)+Li2O(g)=Li(g)+Li2O2(g),,1588,RlnK,-5.17,cal/(mol K) K dimensionless,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 4 right p.384 (PDF p.5),LiO(g)+Li2O(g)=Li(g)+Li2O2(g),,1599,RlnK,-6.08,cal/(mol K) K dimensionless,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 4 right p.384 (PDF p.5),LiO(g)+Li2O(g)=Li(g)+Li2O2(g),,1611,RlnK,-5.21,cal/(mol K) K dimensionless,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 4 right p.384 (PDF p.5),LiO(g)+Li2O(g)=Li(g)+Li2O2(g),,1629,RlnK,-5.50,cal/(mol K) K dimensionless,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 4 right p.384 (PDF p.5),LiO(g)+Li2O(g)=Li(g)+Li2O2(g),,1650,RlnK,-4.30,cal/(mol K) K dimensionless,,,
+kudo_1978,10.1016/0022-3115(78)90460-9,Table 4 right p.384 (PDF p.5),LiO(g)+Li2O(g)=Li(g)+Li2O2(g),,1663,RlnK,-5.13,cal/(mol K) K dimensionless,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,A1,1520,logp_Li|logp_Li2O|logp_O2,-0.340|-0.215|,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,A2,1471,logp_Li|logp_Li2O|logp_O2,-0.777|-0.652|-1.321,log10 Pa,,,"Li2O printed '=0.652', read as -0.652 (gives the paper's dH(2) 422.6); paper's dH(1) 991.5 is a misprint, the pressures give 911.4"
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,A3,1488,logp_Li|logp_Li2O|logp_O2,-0.653|-0.583|-1.194,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,A4,1420,logp_Li|logp_Li2O|logp_O2,-1.191|-1.081|,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,A5,1372,logp_Li|logp_Li2O|logp_O2,-1.684|-1.680|,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,A6,1330,logp_Li|logp_Li2O|logp_O2,-2.140|-2.090|,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,B1,1471,logp_Li|logp_Li2O|logp_O2,-0.854|-0.687|-1.402,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,B2,1508,logp_Li|logp_Li2O|logp_O2,-0.575|-0.431|-1.047,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,B3,1603,logp_Li|logp_Li2O|logp_O2,0.270|0.474|-0.394,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,B4,1563,logp_Li|logp_Li2O|logp_O2,-0.070|0.212|-0.710,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,C1,1567,logp_Li|logp_Li2O|logp_O2,0.142|0.044|-0.775,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,C2,1553,logp_Li|logp_Li2O|logp_O2,-0.012|-0.063|-0.936,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,C3,1534,logp_Li|logp_Li2O|logp_O2,-0.151|-0.191|-1.085,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,C4,1517,logp_Li|logp_Li2O|logp_O2,-0.273|-0.332|-1.191,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,C5,1502,logp_Li|logp_Li2O|logp_O2,-0.399|-0.519|-1.322,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,C6,1479,logp_Li|logp_Li2O|logp_O2,-0.602|-0.677|-1.407,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,C7,1460,logp_Li|logp_Li2O|logp_O2,-0.756|-0.847|-1.509,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,C8,1445,logp_Li|logp_Li2O|logp_O2,-0.912|-1.079|-1.814,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,C9,1422,logp_Li|logp_Li2O|logp_O2,-1.120|-1.223|-2.123,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,C10,1403,logp_Li|logp_Li2O|logp_O2,-1.303|-1.462|,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,C11,1355,logp_Li|logp_Li2O|logp_O2,-1.743|-1.989|,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,C12,1340,logp_Li|logp_Li2O|logp_O2,-1.924|-2.091|,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,C13,1316,logp_Li|logp_Li2O|logp_O2,-2.223|-2.399|,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,C14,1437,logp_Li|logp_Li2O|logp_O2,-1.061|-1.175|-1.742,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,D1,1385,logp_Li|logp_Li2O|logp_O2,-1.448||,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,D2,1471,logp_Li|logp_Li2O|logp_O2,-0.663|-0.664|-1.431,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,D3,1495,logp_Li|logp_Li2O|logp_O2,-0.526|-0.388|-1.189,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,D4,1534,logp_Li|logp_Li2O|logp_O2,-0.235|-0.087|-0.967,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,D5,1572,logp_Li|logp_Li2O|logp_O2,0.179|0.104|-0.784,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,D6,1592,logp_Li|logp_Li2O|logp_O2,0.354|0.240|-0.589,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,D7,1608,logp_Li|logp_Li2O|logp_O2,0.465|0.404|-0.481,log10 Pa,,,"Li2O printed -0.404; sign is a misprint: +0.404 gives the paper's dH(2) 426.8 kJ/mol, -0.404 gives 451.7"
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,D8,1592,logp_Li|logp_Li2O|logp_O2,0.335|0.240|-0.485,log10 Pa,,,
+ikeda_1979,10.5702/massspec1953.27.263,Table 1 p.267 (PDF p.5),Pt cell partial pressures,D9,1582,logp_Li|logp_Li2O|logp_O2,0.258|0.147|-0.708,log10 Pa,,,
+berkowitz_1960,10.1063/1.1731180,Table IV p.536 (PDF p.5),Li2O(s)+H2O(g)=2LiOH(g),,1350,log10K,-3.656,K in atm,H,0.16,
+berkowitz_1960,10.1063/1.1731180,Table IV p.536 (PDF p.5),Li2O(s)+H2O(g)=2LiOH(g),,1306,log10K,-4.012,K in atm,H,0.16,
+berkowitz_1960,10.1063/1.1731180,Table IV p.536 (PDF p.5),Li2O(s)+H2O(g)=2LiOH(g),,1270,log10K,-4.382,K in atm,H,0.16,
+berkowitz_1960,10.1063/1.1731180,Table IV p.536 (PDF p.5),Li2O(s)+H2O(g)=2LiOH(g),,1226,log10K,-5.000,K in atm,H,0.16,
+berkowitz_1960,10.1063/1.1731180,Table IV p.536 (PDF p.5),Li2O(s)+H2O(g)=2LiOH(g),,1152,log10K,-5.829,K in atm,H,0.16,
+berkowitz_1960,10.1063/1.1731180,Table IV p.536 (PDF p.5),Li2O(s)+H2O(g)=2LiOH(g),,1119,log10K,-6.244,K in atm,H,0.04,
+berkowitz_1960,10.1063/1.1731180,Table IV p.536 (PDF p.5),Li2O(s)+H2O(g)=2LiOH(g),,1241,log10K,-4.626,K in atm,H,0.04,
+berkowitz_1960,10.1063/1.1731180,Table IV p.536 (PDF p.5),Li2O(s)+H2O(g)=2LiOH(g),,1314,log10K,-3.902,K in atm,H,0.04,
+berkowitz_1960,10.1063/1.1731180,Table IV p.536 (PDF p.5),Li2O(s)+H2O(g)=2LiOH(g),,1182,log10K,-5.135,K in atm,H,0.04,
+berkowitz_1960,10.1063/1.1731180,Table IV p.536 (PDF p.5),Li2O(s)+H2O(g)=2LiOH(g),,1352,log10K,-3.548,K in atm,H,0.04,
+berkowitz_1960,10.1063/1.1731180,Table IV p.536 (PDF p.5),Li2O(s)+H2O(g)=2LiOH(g),,1154,log10K,-5.4225,K in atm,D,0.05,"Table IV says 'Used H2O' but Table III lists these runs as D2O, and the text (p.537) quotes K(1221) = 2.6e-5 atm for Li2O + D2O = 2LiOD"
+berkowitz_1960,10.1063/1.1731180,Table IV p.536 (PDF p.5),Li2O(s)+H2O(g)=2LiOH(g),,1221,log10K,-4.585,K in atm,D,0.05,see note on 1154 K row
+berkowitz_1960,10.1063/1.1731180,Table IV p.536 (PDF p.5),Li2O(s)+H2O(g)=2LiOH(g),,1274,log10K,-4.036,K in atm,D,0.05,see note on 1154 K row
+berkowitz_1960,10.1063/1.1731180,Table IV p.536 (PDF p.5),Li2O(s)+H2O(g)=2LiOH(g),,1310,log10K,-3.640,K in atm,D,0.05,see note on 1154 K row
+berkowitz_1960,10.1063/1.1731180,Table IV p.536 (PDF p.5),Li2O(s)+H2O(g)=2LiOH(g),,1357,log10K,-3.177,K in atm,D,0.05,see note on 1154 K row
+berkowitz_1960,10.1063/1.1731180,Table IV p.536 (PDF p.5),Li2O(s)+H2O(g)=2LiOH(g),,1403,log10K,-2.886,K in atm,D,0.05,see note on 1154 K row
+berkowitz_1960,10.1063/1.1731180,Table IV p.536 (PDF p.5),Li2O(s)+H2O(g)=2LiOH(g),,1448,log10K,-2.623,K in atm,D,0.05,see note on 1154 K row
+berkowitz_1960,10.1063/1.1731180,Table IV p.536 (PDF p.5),Li2O(s)+H2O(g)=2LiOH(g),,1240,log10K,-4.638,K in atm,D,0.16,"orifice area reduced 10x (text p.535, Table VI); D2O per text"
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1350,log10K,2.03423,K in atm^-1,H,0.16,"Table III is titled for dissociation but tabulates K = p(dimer)/p(LiOH)^2 in atm^-1: its dF column equals +RT ln K, and K gives dimer/monomer 0.023 at 1350 K, matching the ion ratio in Table I"
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1306,log10K,2.40654,K in atm^-1,H,0.16,see note on 1350 K row
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1270,log10K,2.66932,K in atm^-1,H,0.16,
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1226,log10K,3.15594,K in atm^-1,H,0.16,
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1152,log10K,3.82020,K in atm^-1,H,0.16,
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1119,log10K,4.06183,K in atm^-1,H,0.04,
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1241,log10K,2.84198,K in atm^-1,H,0.04,
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1314,log10K,2.49969,K in atm^-1,H,0.04,
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1182,log10K,3.27021,K in atm^-1,H,0.04,
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1352,log10K,2.39445,K in atm^-1,H,0.04,
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1154,log10K,3.5051,K in atm^-1,D,0.05,
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1221,log10K,2.9175,K in atm^-1,D,0.05,
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1274,log10K,2.5159,K in atm^-1,D,0.05,
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1310,log10K,2.1461,K in atm^-1,D,0.05,
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1357,log10K,1.8555,K in atm^-1,D,0.05,
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1403,log10K,1.5119,K in atm^-1,D,0.05,
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1448,log10K,1.3502,K in atm^-1,D,0.05,
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1394,log10K,1.7818,K in atm^-1,D,0.022,
+berkowitz_1960,10.1063/1.1731180,Table III p.536 (PDF p.5),2LiOH(g)=Li2(OH)2(g),,1410,log10K,1.5821,K in atm^-1,D,0.110,
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),158 ml/min 158 ppm H2O,1073,log10K,-7.25,K in atm,H,,"-log K column 'This work'; matches Gurvich 1996 Table 2-16 value for value. K = p(LiOH)^2/p(H2O) in atm, with all vaporized Li counted as LiOH; He carrier at about 1 atm"
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),220 ml/min 4 ppm H2O,1123,log10K,-6.48,K in atm,H,,see note on run 1
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),175 ml/min 65 ppm H2O,1123,log10K,-6.19,K in atm,H,,see note on run 1
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),150 ml/min 105 ppm H2O,1128,log10K,-6.19,K in atm,H,,see note on run 1
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),142 ml/min 420 ppm H2O,1173,log10K,-5.49,K in atm,H,,see note on run 1
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),115 ml/min 220 ppm H2O,1183,log10K,-5.41,K in atm,H,,see note on run 1
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),225 ml/min 110 ppm H2O,1223,log10K,-4.76,K in atm,H,,see note on run 1
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),82 ml/min 170 ppm H2O,1226,log10K,-4.95,K in atm,H,,see note on run 1
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),225 ml/min 110 ppm H2O,1258,log10K,-4.70,K in atm,H,,see note on run 1
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),157 ml/min 440 ppm H2O,1263,log10K,-4.64,K in atm,H,,see note on run 1
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),143 ml/min 115 ppm H2O,1268,log10K,-4.42,K in atm,H,,see note on run 1
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),158 ml/min 45 ppm H2O,1268,log10K,-4.57,K in atm,H,,see note on run 1
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),82 ml/min 170 ppm H2O,1223,log10K,-4.95,K in atm,H,,see note on run 1
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),43 ml/min 285 ppm H2O,1023,log10K,-7.55,K in atm,H,,see note on run 1
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),48 ml/min 295 ppm H2O,1273,log10K,-4.40,K in atm,H,,see note on run 1
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),161 ml/min 93 ppm H2O,1273,log10K,-4.61,K in atm,H,,see note on run 1
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),248 ml/min 73 ppm H2O,1273,log10K,-4.68,K in atm,H,,see note on run 1
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),16 ml/min 110 ppm H2O,1273,log10K,-4.33,K in atm,H,,see note on run 1
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),28 ml/min 94 ppm H2O,1173,log10K,-5.67,K in atm,H,,see note on run 1
+tetenbaum_1984a,10.1016/0022-3115(84)90058-8,Table 1 p.215 (PDF p.3),Li2O(s)+H2O(g)=2LiOH(g),38 ml/min 555 ppm H2O,1083,log10K,-6.66,K in atm,H,,see note on run 1
+jensen_1966,10.1039/tf9666202132,Section "Lithium" p.2135 and Experimental p.2133 (flame T),Li(g)+H2O(g)=LiOH(g)+H(g),flame 3.4/1/2,2475,K,0.23,dimensionless,H,,"K4 from phi_Li = 7.5 +- 1, [H2O] = 0.365 atm, [H] = 0.0113 atm; T = 2475 +- 15 K by D-line reversal"
+cotton_1969,10.1039/tf9696501537,Table 2 p.1541 (all points),Li(g)+H2O(g)=LiOH(g)+H(g),all flames,2370,K,0.270,dimensionless,H,,K1 from the atomizer-calibrated intercept (the authors' preferred value)
+cotton_1969,10.1039/tf9696501537,Table 2 p.1541 (all points),Li(g)+H2O(g)=LiOH(g)+H(g),all flames (intercepts),2370,K,0.224,dimensionless,H,,K1' from the fitted intercepts; same flames as the row above
+kelly_1971,10.1039/tf9716700740,Table 2 p.747 (fit eq. 4),Li(g)+H2O(g)=LiOH(g)+H(g),fit,1950,K,0.0800,dimensionless,H,,"Evaluated from the authors' fit K = A exp(-dH/RT), log10 A = 1.18, dH(2350 K) = 85 kJ/mol, valid 1950-2750 K; three points stand for 33 measurements"
+kelly_1971,10.1039/tf9716700740,Table 2 p.747 (fit eq. 4),Li(g)+H2O(g)=LiOH(g)+H(g),fit,2350,K,0.1953,dimensionless,H,,"Evaluated from the authors' fit K = A exp(-dH/RT), log10 A = 1.18, dH(2350 K) = 85 kJ/mol, valid 1950-2750 K; three points stand for 33 measurements"
+kelly_1971,10.1039/tf9716700740,Table 2 p.747 (fit eq. 4),Li(g)+H2O(g)=LiOH(g)+H(g),fit,2750,K,0.3677,dimensionless,H,,"Evaluated from the authors' fit K = A exp(-dH/RT), log10 A = 1.18, dH(2350 K) = 85 kJ/mol, valid 1950-2750 K; three points stand for 33 measurements"

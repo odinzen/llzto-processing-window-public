@@ -1,0 +1,32 @@
+source,doi,locator,phase,quantity,value,uncertainty,unit,T_K,method,note
+sahu_2015,10.1039/c5tc01308a,Table 3 eq. 11 p.7695,LiTaO3,dHf_ox (1/2 Li2O + 1/2 Ta2O5),-93.74,1.77,kJ/mol,298.15,oxide-melt drop solution 3Na2O.4MoO3 975 K,Li2O ds 90.3 +/- 2.5; Ta2O5 ds 90.41 +/- 2.5 (Table 3 eqs. 1 and 4)
+sahu_2015,10.1039/c5tc01308a,Table 3 eq. 6 p.7695,LiTaO3,dH_drop_solution,93.79,0.43,kJ/mol,975,oxide-melt drop solution,bulk sample
+sahu_2015,10.1039/c5tc01308a,Table 3 eq. 4 p.7695,Ta2O5,dH_drop_solution,90.41,2.5,kJ/mol,975,oxide-melt drop solution,reference value used for LiTaO3
+forbes_2010,10.1016/j.jssc.2010.08.024,Table 1 p.2517,LaTaO4 (850 C form),dH_drop_solution,40.06,1.83,kJ/mol,974,oxide-melt drop solution 3Na2O.4MoO3,eight drops
+forbes_2010,10.1016/j.jssc.2010.08.024,Table 1 p.2517,LaTaO4 (1200 C form),dH_drop_solution,38.22,1.33,kJ/mol,974,oxide-melt drop solution 3Na2O.4MoO3,eight drops
+forbes_2010,10.1016/j.jssc.2010.08.024,Table 3 p.2518,LaTaO4 (850 C form),dHf_ox (1/2 La2O3 + 1/2 Ta2O5),-94.9,8.8,kJ/mol,298.15,as published,uses Ta2O5 ds 115.4 +/- 8.0 derived from Ta metal (p.2517) and La2O3 ds -225.1 +/- 3.2
+forbes_2010,10.1016/j.jssc.2010.08.024,Table 3 p.2518,LaTaO4 (1200 C form),dHf_ox (1/2 La2O3 + 1/2 Ta2O5),-93.1,8.7,kJ/mol,298.15,as published,same references
+forbes_2010,10.1016/j.jssc.2010.08.024,Table 5 p.2518,LaTaO4,dH_trs 850 C form to 1200 C form,1.84,1.87,kJ/mol,298.15,from drop solution,
+subramani_2019,10.1021/acs.inorgchem.9b02675,Table 3 p.16130,La3TaO7,dH_drop_solution,-83.08,1.21,kJ/mol,1073,oxide-melt drop solution 3Na2O.4MoO3,nine drops
+subramani_2019,10.1021/acs.inorgchem.9b02675,Table 3 p.16130,La3TaO7,dHf_ox (3/2 La2O3 + 1/2 Ta2O5),-194.05,3.63,kJ/mol,298.15,oxide-melt drop solution,Ta2O5 ds 111.18 +/- 1.18 at 1073 K (Table 4 footnote b; Hayun et al. unpublished)
+gagarin_2025,10.1134/s0036024425700840,Table 1 p.1484,La3TaO7,S298,262.2,,J/(mol K),298.15,relaxation + adiabatic calorimetry 2-347 K,no transitions 2-1758 K
+gagarin_2025,10.1134/s0036024425700840,Table 1 p.1484,La3TaO7,Cp,224.0,,J/(mol K),298.15,adiabatic calorimetry,smoothed
+gagarin_2025,10.1134/s0036024425700840,Table 1 p.1484,La3TaO7,Cp,281.5,,J/(mol K),1000,DSC 313-1758 K,smoothed
+gagarin_2025,10.1134/s0036024425700840,Table 1 p.1484,La3TaO7,Cp,302.1,,J/(mol K),1500,DSC,smoothed
+gagarin_2025,10.1134/s0036024425700840,Table 1 p.1484,La3TaO7,Cp,312.5,,J/(mol K),1800,DSC,smoothed
+voskanyan_2021,10.1016/j.scriptamat.2021.114139,Table 2 p.4,Zr6Ta2O17,dH_drop_solution,252.57,1.56,kJ/mol,1073,oxide-melt drop solution 3Na2O.4MoO3,
+voskanyan_2021,10.1016/j.scriptamat.2021.114139,Table 2 p.4,Zr6Ta2O17,dHf_ox (6 ZrO2 + Ta2O5),33.64,5.42,kJ/mol,298.15,oxide-melt drop solution,endothermic; entropy stabilized
+loffler_2023,10.1016/j.jeurceramsoc.2023.08.004,Table 5 p.7678,Zr6Ta2O17,G - 6 ZrO2 - Ta2O5 (stoichiometric),24949.9127 - 36.1239067*T,,J/mol,298-3000,CALPHAD assessment,GZR6TA2 on the authors' GZRO2M and F14403T; S298 476.85 J/(mol K) (p.7679)
+zheng_west_1991,10.1039/jm9910100163,p.164,La2Zr2O7(Ta),solubility La(2+y)Ta(y)Zr(2-2y)O7,0.44,,y max,1773,XRD subsolidus 1500 C,mechanism La + Ta = 2 Zr
+zheng_west_1991,10.1039/jm9910100163,p.164,La3TaO7(Zr),solubility La(3-x)Ta(1-x)Zr(2x)O7,0.165,,x max,1773,XRD subsolidus 1500 C,same mechanism
+hayashi_1986,10.1016/0025-5408(86)90184-4,p.290,La3Li7Ta2O13 and La2LiTaO6,existence,,,,1123,XRD after 850 C in air,new phases; no thermochemistry
+smorchkov_2020,10.1134/s0036023620110182,Table 1 p.1741,LiTaO3 + Li3TaO4,p_Li (Knudsen),4.41e-6,,atm,1753,KEMS,a(Li2O) 2.2e-5 and a(Ta2O5) 0.08 (same table)
+smorchkov_2020,10.1134/s0036023620110182,Table 1 p.1741,LiTaO3 + LiTa3O8,p_Li (Knudsen),1.52e-6,,atm,1753,KEMS,printed a(Li2O) 1.6e-7 and a(Ta2O5) 0.88; the printed p_Li2O is ten times too low (its Li2O(g) constant is 5.3e-5 against 5.4e-6 in every other row); from p_Li a(Li2O) = 1.56e-6
+smorchkov_2020,10.1134/s0036023620110182,Table 1 p.1741,LiTa3O8 + Ta2O5,p_Li (Knudsen),0.53e-6,,atm,1753,KEMS,a(Li2O) 1.1e-7
+smorchkov_2020,10.1134/s0036023620110182,Table 1 p.1741,Li2O,p_Li (Knudsen),3.2e-4,,atm,1753,KEMS,reference for a(Li2O) = (p_Li/p_Li over Li2O)^2.5
+smorchkov_2020,10.1134/s0036023620110182,Table 4 p.1743,Li3TaO4,dHf_ox,-153.0,44.5,kJ/mol,298.15,KEMS third law with estimated entropies,
+smorchkov_2020,10.1134/s0036023620110182,Table 4 p.1743,LiTa3O8,dHf_ox,-96.2,48.0,kJ/mol,298.15,KEMS third law with estimated entropies,
+subramani_2020,10.1039/c9ra09759g,Table 3,Li1.2Ta0.2Fe0.6O2 (disordered rock salt),dHf_ox,-47.70,2.23,kJ/mol,298.15,oxide-melt drop solution 3Na2O.4MoO3 1073 K,check only (disordered Li3TaO4 by extrapolation to x = 0.5)
+subramani_2020,10.1039/c9ra09759g,Table 3,Li1.3Ta0.3Fe0.4O2 (disordered rock salt),dHf_ox,-60.22,2.31,kJ/mol,298.15,oxide-melt drop solution 3Na2O.4MoO3 1073 K,check only
+subramani_2020,10.1039/c9ra09759g,Table 3,Li1.4Ta0.4Fe0.2O2 (disordered rock salt),dHf_ox,-73.30,2.48,kJ/mol,298.15,oxide-melt drop solution 3Na2O.4MoO3 1073 K,check only
+kim_2022,10.1016/j.jssc.2022.123450,abstract and Section 3,Li3TaO4,decomposition in open air,LiTaO3 + Li2O(g),,,1373,XRD,suppressed in a sealed container to 1733 K; DSC enthalpies not usable

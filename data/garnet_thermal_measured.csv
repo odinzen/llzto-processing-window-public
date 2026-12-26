@@ -1,0 +1,12 @@
+source,doi,locator,material,quantity,value,uncertainty,unit,T_K,method,note
+neises_2022,10.1039/d2ta00323f,Section 3.4 p.12180,Li6.45Al0.05La3Zr1.6Ta0.4O12,Cp,0.544,,J/(g K),300,DSC sapphire method NETZSCH STA 449 F5 Ar 20 K/min after a 1270 K pre-heat,M 873.16 g/mol (p.12181); 23.5 atoms per formula unit
+neises_2022,10.1039/d2ta00323f,Section 3.4 p.12180,Li6.45Al0.05La3Zr1.6Ta0.4O12,Cp,0.771,,J/(g K),1225,same run,Cp stated valid only below 1225 K (events at 1266 and 1694 K)
+neises_2022,10.1039/d2ta00323f,eqn (2) p.12181,Li6.45Al0.05La3Zr1.6Ta0.4O12,Cp fit a,0.81,,J/(g K),300-1225,Cp = a + bT + cT^-2,signs as corrected in 10.1039/d2ta90204d
+neises_2022,10.1039/d2ta00323f,eqn (2) p.12181,Li6.45Al0.05La3Zr1.6Ta0.4O12,Cp fit b,-2.27e-6,,J/(g K^2),300-1225,,the fit lies 3 % above the two stated values
+neises_2022,10.1039/d2ta00323f,eqn (2) p.12181,Li6.45Al0.05La3Zr1.6Ta0.4O12,Cp fit c,-2.24e4,,J K/g,300-1225,,
+hubaud_2015,10.1016/j.jallcom.2015.05.067,Table 2 p.806,Li7La3Zr2O12 0 wt% Al,linear expansion coefficient,13.016e-6,,1/K,298-973,synchrotron XRD in air,a 13.0871 A
+hubaud_2015,10.1016/j.jallcom.2015.05.067,Table 2 p.806,Li7La3Zr2O12 0.3 wt% Al,linear expansion coefficient,15.498e-6,,1/K,298-973,synchrotron XRD in air,a 13.0584 A; V 2227 A^3 per 8 formula units
+hubaud_2015,10.1016/j.jallcom.2015.05.067,Table 2 p.806,Li7La3Zr2O12 0.5 wt% Al,linear expansion coefficient,16.172e-6,,1/K,298-973,synchrotron XRD in air,a 13.0791 A
+hubaud_2015,10.1016/j.jallcom.2015.05.067,Table 2 p.806,Li7La3Zr2O12 1 wt% Al,linear expansion coefficient,14.526e-6,,1/K,298-973,synchrotron XRD in air,a 13.0464 A
+ni_2012,10.1007/s10853-012-6687-5,Table 2 p.7982,Li6.24La3Zr2Al0.24O11.98,bulk modulus,102.8,0.3,GPa,298,resonant ultrasound,porosity 0.03
+ni_2012,10.1007/s10853-012-6687-5,Table 2 p.7982,Li6.24La3Zr2Al0.24O11.98,bulk modulus,97.7,0.2,GPa,298,resonant ultrasound,porosity 0.06

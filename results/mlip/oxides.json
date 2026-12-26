@@ -1,0 +1,494 @@
+{
+ "MP-0": {
+  "La2LiTaO6": {
+   "formula": "La4Li2O12Ta2",
+   "reduced": "LiLa2TaO6",
+   "n_atoms": 20,
+   "energy_eV": -169.56907224407786,
+   "volume_A3": 263.8583780658371,
+   "converged": true,
+   "steps": 73
+  },
+  "La2O3": {
+   "formula": "La2O3",
+   "reduced": "La2O3",
+   "n_atoms": 5,
+   "energy_eV": -41.93579671317321,
+   "volume_A3": 83.40297193138201,
+   "converged": true,
+   "steps": 26
+  },
+  "La2Zr2O7": {
+   "formula": "La4O14Zr4",
+   "reduced": "La2Zr2O7",
+   "n_atoms": 22,
+   "energy_eV": -199.38137839831487,
+   "volume_A3": 323.6270595814477,
+   "converged": true,
+   "steps": 17
+  },
+  "La3TaO7": {
+   "formula": "La6O14Ta2",
+   "reduced": "La3TaO7",
+   "n_atoms": 22,
+   "energy_eV": -197.16230247181608,
+   "volume_A3": 336.7428773706485,
+   "converged": true,
+   "steps": 66
+  },
+  "LaTaO4": {
+   "formula": "La4O16Ta4",
+   "reduced": "LaTaO4",
+   "n_atoms": 24,
+   "energy_eV": -224.62444332403223,
+   "volume_A3": 334.3225881419906,
+   "converged": true,
+   "steps": 81
+  },
+  "Li2O": {
+   "formula": "Li2O",
+   "reduced": "Li2O",
+   "n_atoms": 3,
+   "energy_eV": -14.235394610434334,
+   "volume_A3": 25.097159666857497,
+   "converged": true,
+   "steps": 7
+  },
+  "Li2ZrO3": {
+   "formula": "Li4O6Zr2",
+   "reduced": "Li2ZrO3",
+   "n_atoms": 12,
+   "energy_eV": -86.80358143013792,
+   "volume_A3": 125.08832364922485,
+   "converged": true,
+   "steps": 52
+  },
+  "Li3TaO4": {
+   "formula": "Li12O16Ta4",
+   "reduced": "Li3TaO4",
+   "n_atoms": 32,
+   "energy_eV": -229.63036422748056,
+   "volume_A3": 310.18650337537434,
+   "converged": true,
+   "steps": 79
+  },
+  "Li7La3Zr2O12": {
+   "formula": "La12Li28O48Zr8",
+   "reduced": "Li7La3Zr2O12",
+   "n_atoms": 96,
+   "energy_eV": -684.7936402415178,
+   "volume_A3": 1112.8349049322915,
+   "converged": true,
+   "steps": 49
+  },
+  "LiTa3O8": {
+   "formula": "Li2O16Ta6",
+   "reduced": "LiTa3O8",
+   "n_atoms": 24,
+   "energy_eV": -221.137984178718,
+   "volume_A3": 284.1164308645162,
+   "converged": true,
+   "steps": 50
+  },
+  "LiTaO3": {
+   "formula": "Li2O6Ta2",
+   "reduced": "LiTaO3",
+   "n_atoms": 10,
+   "energy_eV": -84.30047634369218,
+   "volume_A3": 108.84876439527993,
+   "converged": true,
+   "steps": 46
+  },
+  "Ta2O5": {
+   "formula": "O10Ta4",
+   "reduced": "Ta2O5",
+   "n_atoms": 14,
+   "energy_eV": -136.5904123693901,
+   "volume_A3": 174.11991412395432,
+   "converged": true,
+   "steps": 66
+  },
+  "ZrO2": {
+   "formula": "O8Zr4",
+   "reduced": "ZrO2",
+   "n_atoms": 12,
+   "energy_eV": -113.92299122294281,
+   "volume_A3": 147.3117184309936,
+   "converged": true,
+   "steps": 51
+  },
+  "Li5TaO5": {
+   "formula": "Li5O5Ta",
+   "reduced": "Li5TaO5",
+   "n_atoms": 11,
+   "energy_eV": -71.95509890330082,
+   "volume_A3": 110.27280636064906,
+   "converged": true,
+   "steps": 42
+  },
+  "Li7TaO6": {
+   "formula": "Li7O6Ta",
+   "reduced": "Li7TaO6",
+   "n_atoms": 14,
+   "energy_eV": -85.75063401397198,
+   "volume_A3": 133.4548910535972,
+   "converged": true,
+   "steps": 34
+  },
+  "Li6Zr2O7": {
+   "formula": "Li12O14Zr4",
+   "reduced": "Li6Zr2O7",
+   "n_atoms": 30,
+   "energy_eV": -202.5814146337361,
+   "volume_A3": 323.4434983977593,
+   "converged": true,
+   "steps": 64
+  },
+  "Li8ZrO6": {
+   "formula": "Li8O6Zr",
+   "reduced": "Li8ZrO6",
+   "n_atoms": 15,
+   "energy_eV": -86.23675879569495,
+   "volume_A3": 138.19479150308237,
+   "converged": true,
+   "steps": 44
+  },
+  "LiLaO2": {
+   "formula": "La4Li4O8",
+   "reduced": "LiLaO2",
+   "n_atoms": 16,
+   "energy_eV": -112.20816462298454,
+   "volume_A3": 250.53749836728218,
+   "converged": true,
+   "steps": 42
+  }
+ },
+ "MP-0b3": {
+  "La2LiTaO6": {
+   "formula": "La4Li2O12Ta2",
+   "reduced": "LiLa2TaO6",
+   "n_atoms": 20,
+   "energy_eV": -169.2842595098183,
+   "volume_A3": 265.3763579633585,
+   "converged": true,
+   "steps": 61
+  },
+  "La2O3": {
+   "formula": "La2O3",
+   "reduced": "La2O3",
+   "n_atoms": 5,
+   "energy_eV": -41.86395826479214,
+   "volume_A3": 83.1530074460035,
+   "converged": true,
+   "steps": 27
+  },
+  "La2Zr2O7": {
+   "formula": "La4O14Zr4",
+   "reduced": "La2Zr2O7",
+   "n_atoms": 22,
+   "energy_eV": -199.14301053368783,
+   "volume_A3": 324.296757375632,
+   "converged": true,
+   "steps": 36
+  },
+  "La3TaO7": {
+   "formula": "La6O14Ta2",
+   "reduced": "La3TaO7",
+   "n_atoms": 22,
+   "energy_eV": -197.07616825733658,
+   "volume_A3": 335.7187892293683,
+   "converged": true,
+   "steps": 54
+  },
+  "LaTaO4": {
+   "formula": "La4O16Ta4",
+   "reduced": "LaTaO4",
+   "n_atoms": 24,
+   "energy_eV": -224.46239020288945,
+   "volume_A3": 335.17628873508585,
+   "converged": true,
+   "steps": 60
+  },
+  "Li2O": {
+   "formula": "Li2O",
+   "reduced": "Li2O",
+   "n_atoms": 3,
+   "energy_eV": -14.179317985087893,
+   "volume_A3": 25.144077850700885,
+   "converged": true,
+   "steps": 6
+  },
+  "Li2ZrO3": {
+   "formula": "Li4O6Zr2",
+   "reduced": "Li2ZrO3",
+   "n_atoms": 12,
+   "energy_eV": -86.68832017190579,
+   "volume_A3": 125.37784969619021,
+   "converged": true,
+   "steps": 62
+  },
+  "Li3TaO4": {
+   "formula": "Li12O16Ta4",
+   "reduced": "Li3TaO4",
+   "n_atoms": 32,
+   "energy_eV": -229.25322340899737,
+   "volume_A3": 309.6148628522168,
+   "converged": true,
+   "steps": 71
+  },
+  "Li7La3Zr2O12": {
+   "formula": "La12Li28O48Zr8",
+   "reduced": "Li7La3Zr2O12",
+   "n_atoms": 96,
+   "energy_eV": -684.1324328557278,
+   "volume_A3": 1109.51679849708,
+   "converged": true,
+   "steps": 65
+  },
+  "LiTa3O8": {
+   "formula": "Li2O16Ta6",
+   "reduced": "LiTa3O8",
+   "n_atoms": 24,
+   "energy_eV": -221.04960345811907,
+   "volume_A3": 284.61603922657156,
+   "converged": true,
+   "steps": 64
+  },
+  "LiTaO3": {
+   "formula": "Li2O6Ta2",
+   "reduced": "LiTaO3",
+   "n_atoms": 10,
+   "energy_eV": -84.32407752326291,
+   "volume_A3": 108.6381525207634,
+   "converged": true,
+   "steps": 28
+  },
+  "Ta2O5": {
+   "formula": "O10Ta4",
+   "reduced": "Ta2O5",
+   "n_atoms": 14,
+   "energy_eV": -136.51706561516062,
+   "volume_A3": 173.00502318671516,
+   "converged": true,
+   "steps": 65
+  },
+  "ZrO2": {
+   "formula": "O8Zr4",
+   "reduced": "ZrO2",
+   "n_atoms": 12,
+   "energy_eV": -113.76737831106975,
+   "volume_A3": 147.37588543476608,
+   "converged": true,
+   "steps": 53
+  },
+  "Li5TaO5": {
+   "formula": "Li5O5Ta",
+   "reduced": "Li5TaO5",
+   "n_atoms": 11,
+   "energy_eV": -71.81842651298682,
+   "volume_A3": 110.42343859150733,
+   "converged": true,
+   "steps": 45
+  },
+  "Li7TaO6": {
+   "formula": "Li7O6Ta",
+   "reduced": "Li7TaO6",
+   "n_atoms": 14,
+   "energy_eV": -85.7678546178903,
+   "volume_A3": 133.15734780331078,
+   "converged": true,
+   "steps": 24
+  },
+  "Li6Zr2O7": {
+   "formula": "Li12O14Zr4",
+   "reduced": "Li6Zr2O7",
+   "n_atoms": 30,
+   "energy_eV": -202.3898630935858,
+   "volume_A3": 324.88054481354897,
+   "converged": true,
+   "steps": 45
+  },
+  "Li8ZrO6": {
+   "formula": "Li8O6Zr",
+   "reduced": "Li8ZrO6",
+   "n_atoms": 15,
+   "energy_eV": -86.15962723098325,
+   "volume_A3": 138.02365873457035,
+   "converged": true,
+   "steps": 40
+  },
+  "LiLaO2": {
+   "formula": "La4Li4O8",
+   "reduced": "LiLaO2",
+   "n_atoms": 16,
+   "energy_eV": -111.9577307256644,
+   "volume_A3": 248.599514939786,
+   "converged": true,
+   "steps": 50
+  }
+ },
+ "MPA-0": {
+  "La2LiTaO6": {
+   "formula": "La4Li2O12Ta2",
+   "reduced": "LiLa2TaO6",
+   "n_atoms": 20,
+   "energy_eV": -169.45053924773305,
+   "volume_A3": 266.25821391589693,
+   "converged": true,
+   "steps": 43
+  },
+  "La2O3": {
+   "formula": "La2O3",
+   "reduced": "La2O3",
+   "n_atoms": 5,
+   "energy_eV": -41.90910389559026,
+   "volume_A3": 82.57184370439839,
+   "converged": true,
+   "steps": 43
+  },
+  "La2Zr2O7": {
+   "formula": "La4O14Zr4",
+   "reduced": "La2Zr2O7",
+   "n_atoms": 22,
+   "energy_eV": -199.63981014245076,
+   "volume_A3": 322.40095245486265,
+   "converged": true,
+   "steps": 14
+  },
+  "La3TaO7": {
+   "formula": "La6O14Ta2",
+   "reduced": "La3TaO7",
+   "n_atoms": 22,
+   "energy_eV": -197.12124564660783,
+   "volume_A3": 335.1367334505781,
+   "converged": true,
+   "steps": 50
+  },
+  "LaTaO4": {
+   "formula": "La4O16Ta4",
+   "reduced": "LaTaO4",
+   "n_atoms": 24,
+   "energy_eV": -224.61147323218586,
+   "volume_A3": 334.8477540851031,
+   "converged": true,
+   "steps": 74
+  },
+  "Li2O": {
+   "formula": "Li2O",
+   "reduced": "Li2O",
+   "n_atoms": 3,
+   "energy_eV": -14.242004905780538,
+   "volume_A3": 25.349343893351907,
+   "converged": true,
+   "steps": 7
+  },
+  "Li2ZrO3": {
+   "formula": "Li4O6Zr2",
+   "reduced": "Li2ZrO3",
+   "n_atoms": 12,
+   "energy_eV": -86.77453326634067,
+   "volume_A3": 125.68395099212401,
+   "converged": true,
+   "steps": 52
+  },
+  "Li3TaO4": {
+   "formula": "Li12O16Ta4",
+   "reduced": "Li3TaO4",
+   "n_atoms": 32,
+   "energy_eV": -229.75033443498356,
+   "volume_A3": 310.1815701756985,
+   "converged": true,
+   "steps": 94
+  },
+  "Li7La3Zr2O12": {
+   "formula": "La12Li28O48Zr8",
+   "reduced": "Li7La3Zr2O12",
+   "n_atoms": 96,
+   "energy_eV": -685.062500329684,
+   "volume_A3": 1104.3558200102123,
+   "converged": true,
+   "steps": 55
+  },
+  "LiTa3O8": {
+   "formula": "Li2O16Ta6",
+   "reduced": "LiTa3O8",
+   "n_atoms": 24,
+   "energy_eV": -221.25349305088176,
+   "volume_A3": 285.0620440502657,
+   "converged": true,
+   "steps": 78
+  },
+  "LiTaO3": {
+   "formula": "Li2O6Ta2",
+   "reduced": "LiTaO3",
+   "n_atoms": 10,
+   "energy_eV": -84.43508871026646,
+   "volume_A3": 108.60029830745974,
+   "converged": true,
+   "steps": 35
+  },
+  "Ta2O5": {
+   "formula": "O10Ta4",
+   "reduced": "Ta2O5",
+   "n_atoms": 14,
+   "energy_eV": -136.59495096521144,
+   "volume_A3": 173.0626817634305,
+   "converged": true,
+   "steps": 65
+  },
+  "ZrO2": {
+   "formula": "O8Zr4",
+   "reduced": "ZrO2",
+   "n_atoms": 12,
+   "energy_eV": -114.00997793732371,
+   "volume_A3": 147.7409629705371,
+   "converged": true,
+   "steps": 51
+  },
+  "Li5TaO5": {
+   "formula": "Li5O5Ta",
+   "reduced": "Li5TaO5",
+   "n_atoms": 11,
+   "energy_eV": -71.91729945721869,
+   "volume_A3": 111.05893805132179,
+   "converged": true,
+   "steps": 40
+  },
+  "Li7TaO6": {
+   "formula": "Li7O6Ta",
+   "reduced": "Li7TaO6",
+   "n_atoms": 14,
+   "energy_eV": -85.66359655193793,
+   "volume_A3": 134.13288104228494,
+   "converged": true,
+   "steps": 37
+  },
+  "Li6Zr2O7": {
+   "formula": "Li12O14Zr4",
+   "reduced": "Li6Zr2O7",
+   "n_atoms": 30,
+   "energy_eV": -202.8151519660115,
+   "volume_A3": 324.2016390531537,
+   "converged": true,
+   "steps": 50
+  },
+  "Li8ZrO6": {
+   "formula": "Li8O6Zr",
+   "reduced": "Li8ZrO6",
+   "n_atoms": 15,
+   "energy_eV": -86.34946515129086,
+   "volume_A3": 138.53886721197995,
+   "converged": true,
+   "steps": 37
+  },
+  "LiLaO2": {
+   "formula": "La4Li4O8",
+   "reduced": "LiLaO2",
+   "n_atoms": 16,
+   "energy_eV": -112.25759177796292,
+   "volume_A3": 250.93793788654406,
+   "converged": true,
+   "steps": 41
+  }
+ }
+}

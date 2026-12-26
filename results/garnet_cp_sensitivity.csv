@@ -1,0 +1,13 @@
+T_C,atmosphere,LiOH_data,Li_in_gas_bar_v10,ratio_garnet_Cp_flat_above_1225K,ratio_La2Zr2O7_Cp_flat_above_898K,ratio_both_flat,all_converged
+1250,"N2, 1e-6 bar O2, 0.1% H2O",NASA,5.23909e-04,1.0044,0.9813,0.9856,True
+1250,"N2, 1e-6 bar O2, 0.1% H2O",solid-gas measurements,8.59086e-04,1.0037,0.9841,0.9877,True
+1250,"dry air, 10 ppm H2O",NASA,4.61685e-05,1.0038,0.9837,0.9875,True
+1250,"dry air, 10 ppm H2O",solid-gas measurements,4.75756e-05,1.0035,0.9851,0.9885,True
+1250,"moist air, 2% H2O",NASA,2.81986e-03,1.0052,0.9779,0.9830,True
+1250,"moist air, 2% H2O",solid-gas measurements,4.90746e-03,1.0048,0.9794,0.9841,True
+1300,"N2, 1e-6 bar O2, 0.1% H2O",NASA,7.73013e-04,1.0060,0.9798,0.9857,True
+1300,"N2, 1e-6 bar O2, 0.1% H2O",solid-gas measurements,1.14319e-03,1.0047,0.9839,0.9886,True
+1300,"dry air, 10 ppm H2O",NASA,6.05828e-05,1.0067,0.9777,0.9842,True
+1300,"dry air, 10 ppm H2O",solid-gas measurements,6.12629e-05,1.0065,0.9784,0.9847,True
+1300,"moist air, 2% H2O",NASA,4.34370e-03,1.0076,0.9747,0.9821,True
+1300,"moist air, 2% H2O",solid-gas measurements,7.12295e-03,1.0070,0.9766,0.9834,True
